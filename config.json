@@ -1,0 +1,8 @@
+{
+  "interstitialEveryCatches": 5,
+  "interstitialMinSeconds": 150,
+  "creditMultiplier": 1,
+  "xpMultiplier": 1,
+  "challengeSeconds": 90,
+  "challengeBonusSeconds": 30
+}
